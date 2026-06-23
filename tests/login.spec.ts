@@ -7,10 +7,10 @@ test.describe('Inventory', () => {
     test.beforeEach(async ({page}) => {
         const login = new LoginPage(page);
 
-        await page.goto('https://www.saucedemo.com/');
+        await page.goto('/');
 
         await login.sauceDemoLogin();
-        await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html');
+        await expect(page).toHaveURL('/inventory.html');
     });
 
     test('Add Item to Cart', async ({page}) => {
@@ -18,7 +18,7 @@ test.describe('Inventory', () => {
         const cart = new ShoppingCart(page);
 
         await img.click();
-        await expect(page).toHaveURL('https://www.saucedemo.com/inventory-item.html?id=4');
+        await expect(page).toHaveURL('/inventory-item.html?id=4');
 
         await page.getByRole('button', {name: 'Add to cart'}).click();
         await expect(page.locator('.shopping_cart_link')).toHaveText('1');
