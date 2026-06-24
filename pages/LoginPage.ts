@@ -8,9 +8,9 @@ export class LoginPage {
         this.page = page
     }
 
-    async sauceDemoLogin(){
-        await this.page.getByRole('textbox', {name: 'Username'}).fill('standard_user')
-        await this.page.getByRole('textbox', {name: 'Password'}).fill('secret_sauce')
+    async sauceDemoLogin(username = process.env.TEST_USERNAME!, password = process.env.TEST_PASSWORD!){
+        await this.page.getByRole('textbox', {name: 'Username'}).fill(username)
+        await this.page.getByRole('textbox', {name: 'Password'}).fill(password)
         await this.page.getByRole('button', {name: 'Login'}).click()
     }
 }
