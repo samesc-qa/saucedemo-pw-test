@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test"
-import { LoginPage } from "../pages/LoginPage"
-import { ShoppingCart } from "../pages/ShoppingCart"
+import { LoginPage } from "../../pages/LoginPage"
+import { ShoppingCart } from "../../pages/ShoppingCart"
 
 test.describe('Valid Login & Add item to cart', () => {
 
