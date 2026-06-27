@@ -51,5 +51,5 @@ When adding new UI flows, follow the existing pattern: add/extend a page object 
 - Run new/changed specs against the real site before calling work done — don't rely on guessed selectors or assumed error text. If unsure, write a small throwaway spec to inspect live DOM/error copy, then delete it.
 
 **Git workflow**
-- New feature work goes on a feature branch + PR, not direct commits to `dev`/`main`.
+- All work happens on the `staging` branch — do not create feature branches. Commit directly to `staging`, then open a PR `staging` → `dev` (never commit directly to `dev`/`main`).
 - Keep commits scoped to the requested change; don't sweep in unrelated pending/WIP edits already sitting in the working tree.
