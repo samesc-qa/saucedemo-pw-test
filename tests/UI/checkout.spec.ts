@@ -25,7 +25,7 @@ test.describe('Checkout - Happy Path', () => {
         await inventory.addAllItemsToCart();
         await expect(page.locator('.shopping_cart_badge')).toHaveText(String(inventoryItemCount));
 
-        await cart.ShpCart();
+        await cart.openCart();
         await expect(page).toHaveURL('/cart.html');
 
         const cartItemNames = await cart.getItemNames();

@@ -16,17 +16,21 @@ export class InventoryPage {
         }
     }
 
+    async addItemToCart(itemName: string){
+        const item = this.page.locator('.inventory_item').filter({hasText: itemName});
+        await item.getByRole('button', {name: 'Add to cart'}).click();
+    }
+
+    async openItem(itemName: string){
+        await this.page.getByRole('img', {name: itemName}).click();
+    }
+
     async getItemNames(){
         return this.page.locator('.inventory_item_name').allTextContents();
     }
 
     async getItemCount(){
         return this.page.locator('.inventory_item').count();
-    }
-
-    async getCartBadgeCount(){
-        const badge = this.page.locator('.shopping_cart_badge');
-        return (await badge.isVisible()) ? badge.textContent() : '0';
     }
 
 }
