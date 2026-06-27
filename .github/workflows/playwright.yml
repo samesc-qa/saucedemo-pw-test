@@ -21,6 +21,9 @@ jobs:
         TEST_USERNAME: ${{ secrets.TEST_USERNAME }}
         TEST_PASSWORD: ${{ secrets.TEST_PASSWORD }}
         API_KEY: ${{ secrets.API_KEY }}
+        CHECKOUT_FIRST_NAME: ${{ secrets.CHECKOUT_FIRST_NAME }}
+        CHECKOUT_LAST_NAME: ${{ secrets.CHECKOUT_LAST_NAME }}
+        CHECKOUT_ZIP: ${{ secrets.CHECKOUT_ZIP }}
       run: bunx playwright test
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
