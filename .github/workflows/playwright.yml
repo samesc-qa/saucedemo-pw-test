@@ -16,6 +16,11 @@ jobs:
     - name: Install Playwright Browsers
       run: bunx playwright install --with-deps
     - name: Run Playwright tests
+      env:
+        BASE_URL: ${{ secrets.BASE_URL }}
+        TEST_USERNAME: ${{ secrets.TEST_USERNAME }}
+        TEST_PASSWORD: ${{ secrets.TEST_PASSWORD }}
+        API_KEY: ${{ secrets.API_KEY }}
       run: bunx playwright test
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
