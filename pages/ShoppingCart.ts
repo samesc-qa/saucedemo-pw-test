@@ -12,4 +12,12 @@ export class ShoppingCart {
         await this.page.locator('.shopping_cart_link').click();
     }
 
+    async getItemNames(){
+        return this.page.locator('.cart_item .inventory_item_name').allTextContents();
+    }
+
+    async goToCheckout(){
+        await this.page.getByRole('button', {name: 'Checkout'}).click();
+    }
+
 }
