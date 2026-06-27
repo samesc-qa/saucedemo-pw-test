@@ -31,3 +31,25 @@ Two independent test surfaces under `tests/`, both run by the same Playwright co
 - **`tests/API/`** — API practice tests against the external reqres.in API, using Playwright's built-in `request` fixture directly (no page objects). These target a different base URL (`https://reqres.in/api`) than the configured saucedemo `baseURL`, so requests use full URLs and an `x-api-key` header from `API_KEY`.
 
 When adding new UI flows, follow the existing pattern: add/extend a page object in `pages/`, then consume it from a spec in `tests/UI/`.
+
+## Conventions
+
+**Page objects & selectors**
+- One page object per page in `pages/`. Specs must not inline `page.getByRole(...)`/raw locators for actions that belong to a page — extend the existing page object instead (e.g. `InventoryPage`, `CheckoutPage`, `ItemDetailPage`).
+- Prefer `[data-test="..."]` selectors over CSS classes or placeholder/visible text — Sauce Demo's `data-test` attributes are the stable test hooks and survive copy/CSS changes (see `CheckoutPage.ts`).
+
+**Test structure**
+- One behavior per `test()`. Don't chain unrelated actions (e.g. add-to-cart → remove → logout) into a single test; split into separate tests sharing a `beforeEach`.
+- Happy-path and negative-path coverage for the same feature live in separate spec files (e.g. `checkout.spec.ts` / `checkout-negative.spec.ts`), not combined.
+
+**Test data**
+- Never hardcode credentials or form input in specs. Add a var to `.env`, default it as a page-object method param (see `LoginPage.sauceDemoLogin()`, `CheckoutPage.fillCustomerInfo()`), and reference it via `process.env.X!`.
+- `.env.example` holds only blank placeholders, never real values — actual values live in `.env` (local, gitignored) and GitHub Actions Secrets (CI).
+- Adding a new `.env` var means updating all three together: `.env.example` (blank), the `env:` block in `.github/workflows/playwright.yml` (`secrets.X`), and the actual repo secret (`gh secret set X --body "..."`).
+
+**Verification**
+- Run new/changed specs against the real site before calling work done — don't rely on guessed selectors or assumed error text. If unsure, write a small throwaway spec to inspect live DOM/error copy, then delete it.
+
+**Git workflow**
+- New feature work goes on a feature branch + PR, not direct commits to `dev`/`main`.
+- Keep commits scoped to the requested change; don't sweep in unrelated pending/WIP edits already sitting in the working tree.
