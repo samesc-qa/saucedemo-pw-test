@@ -53,3 +53,4 @@ When adding new UI flows, follow the existing pattern: add/extend a page object 
 **Git workflow**
 - All work happens on the `staging` branch — do not create feature branches. Commit directly to `staging`, then open a PR `staging` → `dev` (never commit directly to `dev`/`main`).
 - Keep commits scoped to the requested change; don't sweep in unrelated pending/WIP edits already sitting in the working tree.
+- CI intentionally only triggers on `main`/`master` (see Commands) — it's a post-merge gate on the `dev` → `main` promotion, not a check run on every `staging`/`dev` commit. Don't add `staging`/`dev` to the workflow's trigger branches to "fix" this.
