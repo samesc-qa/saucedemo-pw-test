@@ -8,7 +8,7 @@ export class ShoppingCart {
         this.page = page
     }
 
-    async ShpCart(){
+    async openCart(){
         await this.page.locator('.shopping_cart_link').click();
     }
 
