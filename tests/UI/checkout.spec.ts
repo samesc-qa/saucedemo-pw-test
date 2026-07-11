@@ -73,6 +73,10 @@ test.describe('Checkout - Happy Path', () => {
         const tax = await checkout.getTax();
         const total = await checkout.getTotal();
 
+        expect(itemTotal).not.toBeNaN();
+        expect(tax).not.toBeNaN();
+        expect(total).not.toBeNaN();
+
         expect(Number((itemTotal + tax).toFixed(2))).toBe(total);
     });
 

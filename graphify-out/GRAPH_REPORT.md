@@ -42,7 +42,6 @@
 - [[_COMMUNITY_.env file (gitignored secretsconfig)|.env file (gitignored secrets/config)]]
 - [[_COMMUNITY_Rationale staging-only workflow, no feature branches, never commit direct to devmain|Rationale: staging-only workflow, no feature branches, never commit direct to dev/main]]
 - [[_COMMUNITY_GitHub Actions Secrets (CI)|GitHub Actions Secrets (CI)]]
-- [[_COMMUNITY_InventoryPage|InventoryPage]]
 - [[_COMMUNITY_ItemDetailPage|ItemDetailPage]]
 - [[_COMMUNITY_LoginPage|LoginPage]]
 - [[_COMMUNITY_npm (disallowed package manager)|npm (disallowed package manager)]]
@@ -73,7 +72,8 @@
 10. `saucedemo-pw-test` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `tests/UI/cart.spec.ts` imports from `pages/InventoryPage.ts` (cross-file UI test dependency)
+- `tests/UI/menu.spec.ts` imports from `pages/Menu.ts` (cross-file UI test dependency)
 
 ## Import Cycles
 - None detected.
