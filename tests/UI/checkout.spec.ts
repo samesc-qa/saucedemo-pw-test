@@ -53,4 +53,31 @@ test.describe('Checkout - Happy Path', () => {
         await expect(page.locator('.shopping_cart_badge')).toBeHidden();
     });
 
+    test('Order summary total equals item total plus tax', async ({page}) => {
+        const inventory = new InventoryPage(page);
+        const cart = new ShoppingCart(page);
+        const checkout = new CheckoutPage(page);
+
+        await inventory.addItemToCart('Sauce Labs Backpack');
+        await inventory.addItemToCart('Sauce Labs Bike Light');
+
+        await cart.openCart();
+        await cart.goToCheckout();
+        await expect(page).toHaveURL('/checkout-step-one.html');
+
+        await checkout.fillCustomerInfo();
+        await checkout.continueToOverview();
+        await expect(page).toHaveURL('/checkout-step-two.html');
+
+        const itemTotal = await checkout.getItemTotal();
+        const tax = await checkout.getTax();
+        const total = await checkout.getTotal();
+
+        expect(itemTotal).not.toBeNaN();
+        expect(tax).not.toBeNaN();
+        expect(total).not.toBeNaN();
+
+        expect(Number((itemTotal + tax).toFixed(2))).toBe(total);
+    });
+
 });

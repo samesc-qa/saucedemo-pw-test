@@ -13,5 +13,13 @@ export class LoginPage {
         await this.page.getByRole('textbox', {name: 'Password'}).fill(password)
         await this.page.getByRole('button', {name: 'Login'}).click()
     }
+
+    error(){
+        return this.page.locator('[data-test="error"]')
+    }
+
+    async dismissError(){
+        await this.page.locator('[data-test="error"] button.error-button').click()
+    }
 }
 

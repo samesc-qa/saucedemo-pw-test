@@ -51,5 +51,16 @@ When adding new UI flows, follow the existing pattern: add/extend a page object 
 - Run new/changed specs against the real site before calling work done — don't rely on guessed selectors or assumed error text. If unsure, write a small throwaway spec to inspect live DOM/error copy, then delete it.
 
 **Git workflow**
-- New feature work goes on a feature branch + PR, not direct commits to `dev`/`main`.
+- All work happens on the `staging` branch — do not create feature branches. Commit directly to `staging`, then open a PR `staging` → `dev` (never commit directly to `dev`/`main`).
 - Keep commits scoped to the requested change; don't sweep in unrelated pending/WIP edits already sitting in the working tree.
+- CI intentionally only triggers on `main`/`master` (see Commands) — it's a post-merge gate on the `dev` → `main` promotion, not a check run on every `staging`/`dev` commit. Don't add `staging`/`dev` to the workflow's trigger branches to "fix" this.
+
+## graphify
+
+This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
+
+Rules:
+- For codebase questions, first run `graphify query "<question>"` when graphify-out/graph.json exists. Use `graphify path "<A>" "<B>"` for relationships and `graphify explain "<concept>"` for focused concepts. These return a scoped subgraph, usually much smaller than GRAPH_REPORT.md or raw grep output.
+- If graphify-out/wiki/index.md exists, use it for broad navigation instead of raw source browsing.
+- Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
+- After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
