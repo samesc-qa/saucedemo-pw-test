@@ -7,12 +7,12 @@
         "id": "claude_claude_md_page_objects_pom_hyperedge",
         "label": "Page objects implementing the Page Object Model",
         "nodes": [
-          "claude_claude_claude_claude_md_loginpage",
-          "claude_claude_claude_claude_md_shoppingcart",
-          "claude_claude_claude_claude_md_inventorypage",
-          "claude_claude_claude_claude_md_checkoutpage",
-          "claude_claude_claude_claude_md_itemdetailpage",
-          "claude_claude_claude_claude_md_pom"
+          "claude_claude_claude_claude_claude_md_loginpage",
+          "claude_claude_claude_claude_claude_md_shoppingcart",
+          "claude_claude_claude_claude_claude_md_inventorypage",
+          "claude_claude_claude_claude_claude_md_checkoutpage",
+          "claude_claude_claude_claude_claude_md_itemdetailpage",
+          "claude_claude_claude_claude_claude_md_pom"
         ],
         "relation": "implement",
         "confidence": "EXTRACTED",
@@ -23,9 +23,9 @@
         "id": "claude_claude_md_env_var_lifecycle_hyperedge",
         "label": "Three-place env var update lifecycle (.env.example, CI workflow, GitHub Actions Secrets)",
         "nodes": [
-          "claude_claude_claude_claude_md_env_file",
-          "claude_claude_claude_claude_md_env_example",
-          "claude_claude_claude_claude_md_github_actions_secrets",
+          "claude_claude_claude_claude_claude_md_env_file",
+          "claude_claude_claude_claude_claude_md_env_example",
+          "claude_claude_claude_claude_claude_md_github_actions_secrets",
           "github_workflows_playwright_workflow"
         ],
         "relation": "participate_in",
@@ -1143,7 +1143,7 @@
       "contributor": null,
       "community": 9,
       "norm_label": "bun (package manager/runtime)",
-      "id": "claude_claude_claude_claude_md_bun"
+      "id": "claude_claude_claude_claude_claude_md_bun"
     },
     {
       "label": "npm (disallowed package manager)",
@@ -1156,7 +1156,7 @@
       "contributor": null,
       "community": 34,
       "norm_label": "npm (disallowed package manager)",
-      "id": "claude_claude_claude_claude_md_npm"
+      "id": "claude_claude_claude_claude_claude_md_npm"
     },
     {
       "label": "Rationale: use bun not npm to avoid dual lockfiles",
@@ -1169,7 +1169,7 @@
       "contributor": null,
       "community": 19,
       "norm_label": "rationale: use bun not npm to avoid dual lockfiles",
-      "id": "claude_claude_claude_claude_md_bun_over_npm_rationale"
+      "id": "claude_claude_claude_claude_claude_md_bun_over_npm_rationale"
     },
     {
       "label": "bunx playwright test CLI commands",
@@ -1182,7 +1182,7 @@
       "contributor": null,
       "community": 37,
       "norm_label": "bunx playwright test cli commands",
-      "id": "claude_claude_claude_claude_md_playwright_test_cli"
+      "id": "claude_claude_claude_claude_claude_md_playwright_test_cli"
     },
     {
       "label": "CI workflow reference (.github/workflows/playwright.yml)",
@@ -1195,7 +1195,7 @@
       "contributor": null,
       "community": 7,
       "norm_label": "ci workflow reference (.github/workflows/playwright.yml)",
-      "id": "claude_claude_claude_claude_md_ci_workflow"
+      "id": "claude_claude_claude_claude_claude_md_ci_workflow"
     },
     {
       "label": ".env file (gitignored secrets/config)",
@@ -1208,7 +1208,7 @@
       "contributor": null,
       "community": 27,
       "norm_label": ".env file (gitignored secrets/config)",
-      "id": "claude_claude_claude_claude_md_env_file"
+      "id": "claude_claude_claude_claude_claude_md_env_file"
     },
     {
       "label": "dotenv (env loader)",
@@ -1221,7 +1221,7 @@
       "contributor": null,
       "community": 25,
       "norm_label": "dotenv (env loader)",
-      "id": "claude_claude_claude_claude_md_dotenv"
+      "id": "claude_claude_claude_claude_claude_md_dotenv"
     },
     {
       "label": "playwright.config.ts",
@@ -1234,7 +1234,7 @@
       "contributor": null,
       "community": 36,
       "norm_label": "playwright.config.ts",
-      "id": "claude_claude_claude_claude_md_playwright_config"
+      "id": "claude_claude_claude_claude_claude_md_playwright_config"
     },
     {
       "label": "BASE_URL env var",
@@ -1247,7 +1247,7 @@
       "contributor": null,
       "community": 3,
       "norm_label": "base_url env var",
-      "id": "claude_claude_claude_claude_md_base_url"
+      "id": "claude_claude_claude_claude_claude_md_base_url"
     },
     {
       "label": "TEST_USERNAME env var",
@@ -1260,7 +1260,7 @@
       "contributor": null,
       "community": 44,
       "norm_label": "test_username env var",
-      "id": "claude_claude_claude_claude_md_test_username"
+      "id": "claude_claude_claude_claude_claude_md_test_username"
     },
     {
       "label": "TEST_PASSWORD env var",
@@ -1273,7 +1273,7 @@
       "contributor": null,
       "community": 43,
       "norm_label": "test_password env var",
-      "id": "claude_claude_claude_claude_md_test_password"
+      "id": "claude_claude_claude_claude_claude_md_test_password"
     },
     {
       "label": "API_KEY env var",
@@ -1286,7 +1286,7 @@
       "contributor": null,
       "community": 8,
       "norm_label": "api_key env var",
-      "id": "claude_claude_claude_claude_md_api_key"
+      "id": "claude_claude_claude_claude_claude_md_api_key"
     },
     {
       "label": "LoginPage.sauceDemoLogin()",
@@ -1299,7 +1299,7 @@
       "contributor": null,
       "community": 33,
       "norm_label": "loginpage.saucedemologin()",
-      "id": "claude_claude_claude_claude_md_loginpage_saucedemologin"
+      "id": "claude_claude_claude_claude_claude_md_loginpage_saucedemologin"
     },
     {
       "label": "reqres.in practice API",
@@ -1312,7 +1312,7 @@
       "contributor": null,
       "community": 40,
       "norm_label": "reqres.in practice api",
-      "id": "claude_claude_claude_claude_md_reqres_api"
+      "id": "claude_claude_claude_claude_claude_md_reqres_api"
     },
     {
       "label": "tests/UI directory (saucedemo UI tests)",
@@ -1325,7 +1325,7 @@
       "contributor": null,
       "community": 46,
       "norm_label": "tests/ui directory (saucedemo ui tests)",
-      "id": "claude_claude_claude_claude_md_tests_ui"
+      "id": "claude_claude_claude_claude_claude_md_tests_ui"
     },
     {
       "label": "tests/API directory (reqres.in API tests)",
@@ -1338,7 +1338,7 @@
       "contributor": null,
       "community": 45,
       "norm_label": "tests/api directory (reqres.in api tests)",
-      "id": "claude_claude_claude_claude_md_tests_api"
+      "id": "claude_claude_claude_claude_claude_md_tests_api"
     },
     {
       "label": "pages/ directory (page objects)",
@@ -1351,7 +1351,7 @@
       "contributor": null,
       "community": 35,
       "norm_label": "pages/ directory (page objects)",
-      "id": "claude_claude_claude_claude_md_pages_dir"
+      "id": "claude_claude_claude_claude_claude_md_pages_dir"
     },
     {
       "label": "LoginPage",
@@ -1364,7 +1364,7 @@
       "contributor": null,
       "community": 32,
       "norm_label": "loginpage",
-      "id": "claude_claude_claude_claude_md_loginpage"
+      "id": "claude_claude_claude_claude_claude_md_loginpage"
     },
     {
       "label": "ShoppingCart",
@@ -1377,7 +1377,7 @@
       "contributor": null,
       "community": 41,
       "norm_label": "shoppingcart",
-      "id": "claude_claude_claude_claude_md_shoppingcart"
+      "id": "claude_claude_claude_claude_claude_md_shoppingcart"
     },
     {
       "label": "InventoryPage",
@@ -1390,7 +1390,7 @@
       "contributor": null,
       "community": 30,
       "norm_label": "inventorypage",
-      "id": "claude_claude_claude_claude_md_inventorypage"
+      "id": "claude_claude_claude_claude_claude_md_inventorypage"
     },
     {
       "label": "CheckoutPage",
@@ -1403,7 +1403,7 @@
       "contributor": null,
       "community": 6,
       "norm_label": "checkoutpage",
-      "id": "claude_claude_claude_claude_md_checkoutpage"
+      "id": "claude_claude_claude_claude_claude_md_checkoutpage"
     },
     {
       "label": "ItemDetailPage",
@@ -1416,7 +1416,7 @@
       "contributor": null,
       "community": 31,
       "norm_label": "itemdetailpage",
-      "id": "claude_claude_claude_claude_md_itemdetailpage"
+      "id": "claude_claude_claude_claude_claude_md_itemdetailpage"
     },
     {
       "label": "Page Object Model pattern",
@@ -1429,7 +1429,7 @@
       "contributor": null,
       "community": 38,
       "norm_label": "page object model pattern",
-      "id": "claude_claude_claude_claude_md_pom"
+      "id": "claude_claude_claude_claude_claude_md_pom"
     },
     {
       "label": "data-test selector convention",
@@ -1442,7 +1442,7 @@
       "contributor": null,
       "community": 23,
       "norm_label": "data-test selector convention",
-      "id": "claude_claude_claude_claude_md_data_test_selectors"
+      "id": "claude_claude_claude_claude_claude_md_data_test_selectors"
     },
     {
       "label": "Rationale: data-test survives copy/CSS changes",
@@ -1455,7 +1455,7 @@
       "contributor": null,
       "community": 22,
       "norm_label": "rationale: data-test survives copy/css changes",
-      "id": "claude_claude_claude_claude_md_data_test_rationale"
+      "id": "claude_claude_claude_claude_claude_md_data_test_rationale"
     },
     {
       "label": "CheckoutPage.ts",
@@ -1468,7 +1468,7 @@
       "contributor": null,
       "community": 11,
       "norm_label": "checkoutpage.ts",
-      "id": "claude_claude_claude_claude_md_checkoutpage_ts"
+      "id": "claude_claude_claude_claude_claude_md_checkoutpage_ts"
     },
     {
       "label": "CheckoutPage.fillCustomerInfo()",
@@ -1481,7 +1481,7 @@
       "contributor": null,
       "community": 21,
       "norm_label": "checkoutpage.fillcustomerinfo()",
-      "id": "claude_claude_claude_claude_md_checkoutpage_fillcustomerinfo"
+      "id": "claude_claude_claude_claude_claude_md_checkoutpage_fillcustomerinfo"
     },
     {
       "label": "checkout.spec.ts (happy path)",
@@ -1494,7 +1494,7 @@
       "contributor": null,
       "community": 20,
       "norm_label": "checkout.spec.ts (happy path)",
-      "id": "claude_claude_claude_claude_md_checkout_spec"
+      "id": "claude_claude_claude_claude_claude_md_checkout_spec"
     },
     {
       "label": "checkout-negative.spec.ts (negative path)",
@@ -1507,7 +1507,7 @@
       "contributor": null,
       "community": 12,
       "norm_label": "checkout-negative.spec.ts (negative path)",
-      "id": "claude_claude_claude_claude_md_checkout_negative_spec"
+      "id": "claude_claude_claude_claude_claude_md_checkout_negative_spec"
     },
     {
       "label": ".env.example (blank placeholders)",
@@ -1520,7 +1520,7 @@
       "contributor": null,
       "community": 26,
       "norm_label": ".env.example (blank placeholders)",
-      "id": "claude_claude_claude_claude_md_env_example"
+      "id": "claude_claude_claude_claude_claude_md_env_example"
     },
     {
       "label": "GitHub Actions Secrets (CI)",
@@ -1533,7 +1533,7 @@
       "contributor": null,
       "community": 29,
       "norm_label": "github actions secrets (ci)",
-      "id": "claude_claude_claude_claude_md_github_actions_secrets"
+      "id": "claude_claude_claude_claude_claude_md_github_actions_secrets"
     },
     {
       "label": "staging branch (all work happens here)",
@@ -1546,7 +1546,7 @@
       "contributor": null,
       "community": 42,
       "norm_label": "staging branch (all work happens here)",
-      "id": "claude_claude_claude_claude_md_staging_branch"
+      "id": "claude_claude_claude_claude_claude_md_staging_branch"
     },
     {
       "label": "dev branch (PR target from staging)",
@@ -1559,7 +1559,7 @@
       "contributor": null,
       "community": 24,
       "norm_label": "dev branch (pr target from staging)",
-      "id": "claude_claude_claude_claude_md_dev_branch"
+      "id": "claude_claude_claude_claude_claude_md_dev_branch"
     },
     {
       "label": "Rationale: staging-only workflow, no feature branches, never commit direct to dev/main",
@@ -1572,7 +1572,7 @@
       "contributor": null,
       "community": 28,
       "norm_label": "rationale: staging-only workflow, no feature branches, never commit direct to dev/main",
-      "id": "claude_claude_claude_claude_md_git_workflow_rationale"
+      "id": "claude_claude_claude_claude_claude_md_git_workflow_rationale"
     },
     {
       "label": "saucedemo-pw-test project architecture (as described in CLAUDE.md)",
@@ -1585,7 +1585,7 @@
       "contributor": null,
       "community": 39,
       "norm_label": "saucedemo-pw-test project architecture (as described in claude.md)",
-      "id": "claude_claude_claude_claude_md_project"
+      "id": "claude_claude_claude_claude_claude_md_project"
     },
     {
       "label": "Playwright Tests workflow",
@@ -3358,12 +3358,12 @@
       "id": "claude_claude_md_page_objects_pom_hyperedge",
       "label": "Page objects implementing the Page Object Model",
       "nodes": [
-        "claude_claude_claude_claude_md_loginpage",
-        "claude_claude_claude_claude_md_shoppingcart",
-        "claude_claude_claude_claude_md_inventorypage",
-        "claude_claude_claude_claude_md_checkoutpage",
-        "claude_claude_claude_claude_md_itemdetailpage",
-        "claude_claude_claude_claude_md_pom"
+        "claude_claude_claude_claude_claude_md_loginpage",
+        "claude_claude_claude_claude_claude_md_shoppingcart",
+        "claude_claude_claude_claude_claude_md_inventorypage",
+        "claude_claude_claude_claude_claude_md_checkoutpage",
+        "claude_claude_claude_claude_claude_md_itemdetailpage",
+        "claude_claude_claude_claude_claude_md_pom"
       ],
       "relation": "implement",
       "confidence": "EXTRACTED",
@@ -3374,9 +3374,9 @@
       "id": "claude_claude_md_env_var_lifecycle_hyperedge",
       "label": "Three-place env var update lifecycle (.env.example, CI workflow, GitHub Actions Secrets)",
       "nodes": [
-        "claude_claude_claude_claude_md_env_file",
-        "claude_claude_claude_claude_md_env_example",
-        "claude_claude_claude_claude_md_github_actions_secrets",
+        "claude_claude_claude_claude_claude_md_env_file",
+        "claude_claude_claude_claude_claude_md_env_example",
+        "claude_claude_claude_claude_claude_md_github_actions_secrets",
         "github_workflows_playwright_workflow"
       ],
       "relation": "participate_in",
@@ -3401,5 +3401,5 @@
       "source_file": ".github/workflows/playwright.yml"
     }
   ],
-  "built_at_commit": "2c3f5ba0a23b741b9a8070b40da1a3a04261c0f9"
+  "built_at_commit": "e039fe132b1f13a71b8aa1bd04ce000f30a6b3d1"
 }

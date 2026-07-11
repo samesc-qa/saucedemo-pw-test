@@ -45,8 +45,8 @@
     "semantic_hash": ""
   },
   "tests/UI/checkout.spec.ts": {
-    "mtime": 1783649643.9720469,
-    "ast_hash": "48a8323db3d41f0044c664a7ed3b2454",
+    "mtime": 1783802603.3858435,
+    "ast_hash": "d6a617f12df2b7b3874280c856df0bf6",
     "semantic_hash": ""
   },
   "tests/UI/login.spec.ts": {
@@ -95,8 +95,8 @@
     "semantic_hash": ""
   },
   "tests/UI/inventory.spec.ts": {
-    "mtime": 1783649611.8627725,
-    "ast_hash": "3c9c9c28bc70f06dbf113a72ab63a8ba",
+    "mtime": 1783802615.1246758,
+    "ast_hash": "eae68f977f59f1b78d7c70ac51b2d646",
     "semantic_hash": ""
   },
   "tests/UI/menu.spec.ts": {

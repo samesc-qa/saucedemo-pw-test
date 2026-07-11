@@ -1,7 +1,7 @@
-# Graph Report - saucedemo-pw-test  (2026-07-09)
+# Graph Report - saucedemo-pw-test  (2026-07-11)
 
 ## Corpus Check
-- 20 files · ~4,501 words
+- 20 files · ~4,543 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2c3f5ba0`
+- Built from commit: `e039fe13`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -79,8 +79,8 @@
 - None detected.
 
 ## Hyperedges (group relationships)
-- **Page objects implementing the Page Object Model** — claude_claude_claude_claude_md_loginpage, claude_claude_claude_claude_md_shoppingcart, claude_claude_claude_claude_md_inventorypage, claude_claude_claude_claude_md_checkoutpage, claude_claude_claude_claude_md_itemdetailpage, claude_claude_claude_claude_md_pom [EXTRACTED 1.00]
-- **Three-place env var update lifecycle (.env.example, CI workflow, GitHub Actions Secrets)** — claude_claude_claude_claude_md_env_file, claude_claude_claude_claude_md_env_example, claude_claude_claude_claude_md_github_actions_secrets, github_workflows_playwright_workflow [EXTRACTED 1.00]
+- **Page objects implementing the Page Object Model** — claude_claude_claude_claude_claude_md_loginpage, claude_claude_claude_claude_claude_md_shoppingcart, claude_claude_claude_claude_claude_md_inventorypage, claude_claude_claude_claude_claude_md_checkoutpage, claude_claude_claude_claude_claude_md_itemdetailpage, claude_claude_claude_claude_claude_md_pom [EXTRACTED 1.00]
+- **Three-place env var update lifecycle (.env.example, CI workflow, GitHub Actions Secrets)** — claude_claude_claude_claude_claude_md_env_file, claude_claude_claude_claude_claude_md_env_example, claude_claude_claude_claude_claude_md_github_actions_secrets, github_workflows_playwright_workflow [EXTRACTED 1.00]
 - **CI pipeline steps forming the Playwright test job** — github_workflows_playwright_checkout_action, github_workflows_playwright_setup_bun_action, github_workflows_playwright_install_deps_step, github_workflows_playwright_install_browsers_step, github_workflows_playwright_run_tests_step, github_workflows_playwright_upload_artifact_action [EXTRACTED 1.00]
 
 ## Communities (49 total, 39 thin omitted)
