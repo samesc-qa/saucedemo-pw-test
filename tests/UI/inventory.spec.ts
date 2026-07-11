@@ -88,11 +88,12 @@ test.describe('Inventory - Products page', () => {
 
     test('Opening an item navigates to its detail page', async ({page}) => {
         const inventory = new InventoryPage(page);
+        const item = new ItemDetailPage(page);
 
         await inventory.openItem('Sauce Labs Backpack');
 
         await expect(page).toHaveURL(/\/inventory-item\.html\?id=\d+/);
-        await expect(page.locator('.inventory_details_name')).toHaveText('Sauce Labs Backpack');
+        expect(await item.getName()).toBe('Sauce Labs Backpack');
     });
 
     test('Footer exposes the Twitter, Facebook and LinkedIn links', async ({page}) => {
@@ -126,6 +127,18 @@ test.describe('Inventory - Item detail page', () => {
 
         await expect(page.locator('.shopping_cart_badge')).toHaveText('1');
         await expect(page.getByRole('button', {name: 'Remove'})).toBeVisible();
+    });
+
+    test('Remove from cart on the detail page clears the badge', async ({page}) => {
+        const item = new ItemDetailPage(page);
+
+        await item.addToCart();
+        await expect(page.locator('.shopping_cart_badge')).toHaveText('1');
+
+        await item.removeFromCart();
+
+        await expect(page.locator('.shopping_cart_badge')).toBeHidden();
+        await expect(page.getByRole('button', {name: 'Add to cart'})).toBeVisible();
     });
 
     test('Back to products returns to the inventory', async ({page}) => {
