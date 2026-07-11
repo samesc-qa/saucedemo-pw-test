@@ -65,4 +65,58 @@ test.describe("Reqres API practice", () => {
         });
         expect(response.status()).toBe(204);
     });
+
+    test("GET /users?page=1 - pagination metadata is consistent", async ({ request }) => {
+        const response = await request.get(`${BASE_URL}/users?page=1`, {
+            headers: { "x-api-key": API_KEY! },
+        });
+        expect(response.status()).toBe(200);
+
+        const body = await response.json();
+        expect(body.page).toBe(1);
+        expect(body.per_page).toBe(body.data.length);
+        expect(body.total).toBeGreaterThanOrEqual(body.data.length);
+    });
+
+    test("GET /unknown - list resources", async ({ request }) => {
+        const response = await request.get(`${BASE_URL}/unknown`, {
+            headers: { "x-api-key": API_KEY! },
+        });
+        expect(response.status()).toBe(200);
+
+        const body = await response.json();
+        expect(body.data.length).toBeGreaterThan(0);
+        expect(body.data[0]).toHaveProperty("name");
+        expect(body.data[0]).toHaveProperty("year");
+    });
+
+    test("GET /unknown/:id - single resource", async ({ request }) => {
+        const response = await request.get(`${BASE_URL}/unknown/2`, {
+            headers: { "x-api-key": API_KEY! },
+        });
+        expect(response.status()).toBe(200);
+
+        const body = await response.json();
+        expect(body.data.id).toBe(2);
+        expect(body.data).toHaveProperty("color");
+    });
+
+    test("GET /unknown/:id - resource not found", async ({ request }) => {
+        const response = await request.get(`${BASE_URL}/unknown/23`, {
+            headers: { "x-api-key": API_KEY! },
+        });
+        expect(response.status()).toBe(404);
+    });
+
+    test("PATCH /users/:id - partial update", async ({ request }) => {
+        const response = await request.patch(`${BASE_URL}/users/2`, {
+            headers: { "x-api-key": API_KEY! },
+            data: { job: "zion resident" },
+        });
+        expect(response.status()).toBe(200);
+
+        const body = await response.json();
+        expect(body.job).toBe("zion resident");
+        expect(body).toHaveProperty("updatedAt");
+    });
 });

@@ -7,12 +7,12 @@
         "id": "claude_claude_md_page_objects_pom_hyperedge",
         "label": "Page objects implementing the Page Object Model",
         "nodes": [
-          "claude_claude_claude_md_loginpage",
-          "claude_claude_claude_md_shoppingcart",
-          "claude_claude_claude_md_inventorypage",
-          "claude_claude_claude_md_checkoutpage",
-          "claude_claude_claude_md_itemdetailpage",
-          "claude_claude_claude_md_pom"
+          "claude_claude_claude_claude_md_loginpage",
+          "claude_claude_claude_claude_md_shoppingcart",
+          "claude_claude_claude_claude_md_inventorypage",
+          "claude_claude_claude_claude_md_checkoutpage",
+          "claude_claude_claude_claude_md_itemdetailpage",
+          "claude_claude_claude_claude_md_pom"
         ],
         "relation": "implement",
         "confidence": "EXTRACTED",
@@ -23,9 +23,9 @@
         "id": "claude_claude_md_env_var_lifecycle_hyperedge",
         "label": "Three-place env var update lifecycle (.env.example, CI workflow, GitHub Actions Secrets)",
         "nodes": [
-          "claude_claude_claude_md_env_file",
-          "claude_claude_claude_md_env_example",
-          "claude_claude_claude_md_github_actions_secrets",
+          "claude_claude_claude_claude_md_env_file",
+          "claude_claude_claude_claude_md_env_example",
+          "claude_claude_claude_claude_md_github_actions_secrets",
           "github_workflows_playwright_workflow"
         ],
         "relation": "participate_in",
@@ -313,10 +313,50 @@
       "norm_label": ".getsummarytotal()"
     },
     {
+      "label": ".getItemTotal()",
+      "file_type": "code",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "pages_checkoutpage_checkoutpage_getitemtotal",
+      "community": 4,
+      "norm_label": ".getitemtotal()"
+    },
+    {
+      "label": ".getTax()",
+      "file_type": "code",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "pages_checkoutpage_checkoutpage_gettax",
+      "community": 4,
+      "norm_label": ".gettax()"
+    },
+    {
+      "label": ".getTotal()",
+      "file_type": "code",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "pages_checkoutpage_checkoutpage_gettotal",
+      "community": 4,
+      "norm_label": ".gettotal()"
+    },
+    {
+      "label": ".parseAmount()",
+      "file_type": "code",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "pages_checkoutpage_checkoutpage_parseamount",
+      "community": 4,
+      "norm_label": ".parseamount()"
+    },
+    {
       "label": ".finishOrder()",
       "file_type": "code",
       "source_file": "pages/CheckoutPage.ts",
-      "source_location": "L45",
+      "source_location": "L68",
       "_origin": "ast",
       "id": "pages_checkoutpage_checkoutpage_finishorder",
       "community": 4,
@@ -326,7 +366,7 @@
       "label": ".getCompleteHeader()",
       "file_type": "code",
       "source_file": "pages/CheckoutPage.ts",
-      "source_location": "L51",
+      "source_location": "L74",
       "_origin": "ast",
       "id": "pages_checkoutpage_checkoutpage_getcompleteheader",
       "community": 4,
@@ -336,7 +376,7 @@
       "label": ".backToProducts()",
       "file_type": "code",
       "source_file": "pages/CheckoutPage.ts",
-      "source_location": "L55",
+      "source_location": "L78",
       "_origin": "ast",
       "id": "pages_checkoutpage_checkoutpage_backtoproducts",
       "community": 4,
@@ -359,7 +399,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage",
-      "community": 0,
+      "community": 16,
       "norm_label": "inventorypage"
     },
     {
@@ -369,7 +409,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage_constructor",
-      "community": 0,
+      "community": 16,
       "norm_label": ".constructor()"
     },
     {
@@ -379,7 +419,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage_addallitemstocart",
-      "community": 0,
+      "community": 16,
       "norm_label": ".addallitemstocart()"
     },
     {
@@ -389,38 +429,88 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage_additemtocart",
-      "community": 0,
+      "community": 16,
       "norm_label": ".additemtocart()"
+    },
+    {
+      "label": ".removeItemFromCart()",
+      "file_type": "code",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "pages_inventorypage_inventorypage_removeitemfromcart",
+      "community": 16,
+      "norm_label": ".removeitemfromcart()"
     },
     {
       "label": ".openItem()",
       "file_type": "code",
       "source_file": "pages/InventoryPage.ts",
-      "source_location": "L24",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage_openitem",
-      "community": 0,
+      "community": 16,
       "norm_label": ".openitem()"
     },
     {
       "label": ".getItemNames()",
       "file_type": "code",
       "source_file": "pages/InventoryPage.ts",
-      "source_location": "L28",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage_getitemnames",
-      "community": 0,
+      "community": 16,
       "norm_label": ".getitemnames()"
     },
     {
       "label": ".getItemCount()",
       "file_type": "code",
       "source_file": "pages/InventoryPage.ts",
-      "source_location": "L32",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "pages_inventorypage_inventorypage_getitemcount",
-      "community": 0,
+      "community": 16,
       "norm_label": ".getitemcount()"
+    },
+    {
+      "label": ".sortBy()",
+      "file_type": "code",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "pages_inventorypage_inventorypage_sortby",
+      "community": 16,
+      "norm_label": ".sortby()"
+    },
+    {
+      "label": ".getItemPrices()",
+      "file_type": "code",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "pages_inventorypage_inventorypage_getitemprices",
+      "community": 16,
+      "norm_label": ".getitemprices()"
+    },
+    {
+      "label": ".getCartBadgeCount()",
+      "file_type": "code",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "pages_inventorypage_inventorypage_getcartbadgecount",
+      "community": 16,
+      "norm_label": ".getcartbadgecount()"
+    },
+    {
+      "label": ".footerLink()",
+      "file_type": "code",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "pages_inventorypage_inventorypage_footerlink",
+      "community": 16,
+      "norm_label": ".footerlink()"
     },
     {
       "label": "ItemDetailPage.ts",
@@ -463,6 +553,36 @@
       "norm_label": ".addtocart()"
     },
     {
+      "label": ".removeFromCart()",
+      "file_type": "code",
+      "source_file": "pages/ItemDetailPage.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "pages_itemdetailpage_itemdetailpage_removefromcart",
+      "community": 10,
+      "norm_label": ".removefromcart()"
+    },
+    {
+      "label": ".getName()",
+      "file_type": "code",
+      "source_file": "pages/ItemDetailPage.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "pages_itemdetailpage_itemdetailpage_getname",
+      "community": 10,
+      "norm_label": ".getname()"
+    },
+    {
+      "label": ".backToProducts()",
+      "file_type": "code",
+      "source_file": "pages/ItemDetailPage.ts",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "pages_itemdetailpage_itemdetailpage_backtoproducts",
+      "community": 10,
+      "norm_label": ".backtoproducts()"
+    },
+    {
       "label": "LoginPage.ts",
       "file_type": "code",
       "source_file": "pages/LoginPage.ts",
@@ -501,6 +621,116 @@
       "id": "pages_loginpage_loginpage_saucedemologin",
       "community": 0,
       "norm_label": ".saucedemologin()"
+    },
+    {
+      "label": ".error()",
+      "file_type": "code",
+      "source_file": "pages/LoginPage.ts",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "pages_loginpage_loginpage_error",
+      "community": 0,
+      "norm_label": ".error()"
+    },
+    {
+      "label": ".dismissError()",
+      "file_type": "code",
+      "source_file": "pages/LoginPage.ts",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "pages_loginpage_loginpage_dismisserror",
+      "community": 0,
+      "norm_label": ".dismisserror()"
+    },
+    {
+      "label": "Menu.ts",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pages_menu",
+      "community": 17,
+      "norm_label": "menu.ts"
+    },
+    {
+      "label": "Menu",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "pages_menu_menu",
+      "community": 17,
+      "norm_label": "menu"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "pages_menu_menu_constructor",
+      "community": 17,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".open()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "pages_menu_menu_open",
+      "community": 17,
+      "norm_label": ".open()"
+    },
+    {
+      "label": ".close()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "pages_menu_menu_close",
+      "community": 17,
+      "norm_label": ".close()"
+    },
+    {
+      "label": ".allItems()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "pages_menu_menu_allitems",
+      "community": 17,
+      "norm_label": ".allitems()"
+    },
+    {
+      "label": ".logout()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "pages_menu_menu_logout",
+      "community": 17,
+      "norm_label": ".logout()"
+    },
+    {
+      "label": ".resetAppState()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "pages_menu_menu_resetappstate",
+      "community": 17,
+      "norm_label": ".resetappstate()"
+    },
+    {
+      "label": ".aboutLink()",
+      "file_type": "code",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "pages_menu_menu_aboutlink",
+      "community": 17,
+      "norm_label": ".aboutlink()"
     },
     {
       "label": "ShoppingCart.ts",
@@ -553,10 +783,40 @@
       "norm_label": ".getitemnames()"
     },
     {
-      "label": ".goToCheckout()",
+      "label": ".getItemCount()",
       "file_type": "code",
       "source_file": "pages/ShoppingCart.ts",
       "source_location": "L19",
+      "_origin": "ast",
+      "id": "pages_shoppingcart_shoppingcart_getitemcount",
+      "community": 0,
+      "norm_label": ".getitemcount()"
+    },
+    {
+      "label": ".removeItem()",
+      "file_type": "code",
+      "source_file": "pages/ShoppingCart.ts",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "pages_shoppingcart_shoppingcart_removeitem",
+      "community": 0,
+      "norm_label": ".removeitem()"
+    },
+    {
+      "label": ".continueShopping()",
+      "file_type": "code",
+      "source_file": "pages/ShoppingCart.ts",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "pages_shoppingcart_shoppingcart_continueshopping",
+      "community": 0,
+      "norm_label": ".continueshopping()"
+    },
+    {
+      "label": ".goToCheckout()",
+      "file_type": "code",
+      "source_file": "pages/ShoppingCart.ts",
+      "source_location": "L32",
       "_origin": "ast",
       "id": "pages_shoppingcart_shoppingcart_gotocheckout",
       "community": 0,
@@ -583,6 +843,26 @@
       "norm_label": "reqresapi.spec.ts"
     },
     {
+      "label": "ReqResAuth.spec.ts",
+      "file_type": "code",
+      "source_file": "tests/API/ReqResAuth.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_api_reqresauth_spec",
+      "community": 48,
+      "norm_label": "reqresauth.spec.ts"
+    },
+    {
+      "label": "cart.spec.ts",
+      "file_type": "code",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_ui_cart_spec",
+      "community": 0,
+      "norm_label": "cart.spec.ts"
+    },
+    {
       "label": "checkout-negative.spec.ts",
       "file_type": "code",
       "source_file": "tests/UI/checkout-negative.spec.ts",
@@ -603,6 +883,16 @@
       "norm_label": "checkout.spec.ts"
     },
     {
+      "label": "inventory.spec.ts",
+      "file_type": "code",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_ui_inventory_spec",
+      "community": 10,
+      "norm_label": "inventory.spec.ts"
+    },
+    {
       "label": "login.spec.ts",
       "file_type": "code",
       "source_file": "tests/UI/login.spec.ts",
@@ -611,6 +901,16 @@
       "id": "tests_ui_login_spec",
       "community": 0,
       "norm_label": "login.spec.ts"
+    },
+    {
+      "label": "menu.spec.ts",
+      "file_type": "code",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_ui_menu_spec",
+      "community": 17,
+      "norm_label": "menu.spec.ts"
     },
     {
       "label": "tsconfig.json",
@@ -713,6 +1013,126 @@
       "norm_label": "include"
     },
     {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "claude_claude",
+      "community": 18,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "Commands",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "claude_claude_commands",
+      "community": 18,
+      "norm_label": "commands"
+    },
+    {
+      "label": "Environment",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "claude_claude_environment",
+      "community": 18,
+      "norm_label": "environment"
+    },
+    {
+      "label": "Architecture",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "claude_claude_architecture",
+      "community": 18,
+      "norm_label": "architecture"
+    },
+    {
+      "label": "Conventions",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "claude_claude_conventions",
+      "community": 18,
+      "norm_label": "conventions"
+    },
+    {
+      "label": "graphify",
+      "file_type": "document",
+      "source_file": ".claude/CLAUDE.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "claude_claude_graphify",
+      "community": 18,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 13,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "saucedemo-pw-test",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_saucedemo_pw_test",
+      "community": 13,
+      "norm_label": "saucedemo-pw-test"
+    },
+    {
+      "label": "What's in here",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "readme_what_s_in_here",
+      "community": 13,
+      "norm_label": "what's in here"
+    },
+    {
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "readme_stack",
+      "community": 13,
+      "norm_label": "stack"
+    },
+    {
+      "label": "Running tests",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "readme_running_tests",
+      "community": 13,
+      "norm_label": "running tests"
+    },
+    {
+      "label": "CI & workflow",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "readme_ci_workflow",
+      "community": 13,
+      "norm_label": "ci & workflow"
+    },
+    {
       "label": "Bun (package manager/runtime)",
       "file_type": "concept",
       "source_file": ".claude/CLAUDE.md",
@@ -721,9 +1141,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_bun",
       "community": 9,
-      "norm_label": "bun (package manager/runtime)"
+      "norm_label": "bun (package manager/runtime)",
+      "id": "claude_claude_claude_claude_md_bun"
     },
     {
       "label": "npm (disallowed package manager)",
@@ -734,9 +1154,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_npm",
-      "community": 9,
-      "norm_label": "npm (disallowed package manager)"
+      "community": 34,
+      "norm_label": "npm (disallowed package manager)",
+      "id": "claude_claude_claude_claude_md_npm"
     },
     {
       "label": "Rationale: use bun not npm to avoid dual lockfiles",
@@ -747,9 +1167,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_bun_over_npm_rationale",
-      "community": 9,
-      "norm_label": "rationale: use bun not npm to avoid dual lockfiles"
+      "community": 19,
+      "norm_label": "rationale: use bun not npm to avoid dual lockfiles",
+      "id": "claude_claude_claude_claude_md_bun_over_npm_rationale"
     },
     {
       "label": "bunx playwright test CLI commands",
@@ -760,9 +1180,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_playwright_test_cli",
-      "community": 9,
-      "norm_label": "bunx playwright test cli commands"
+      "community": 37,
+      "norm_label": "bunx playwright test cli commands",
+      "id": "claude_claude_claude_claude_md_playwright_test_cli"
     },
     {
       "label": "CI workflow reference (.github/workflows/playwright.yml)",
@@ -773,9 +1193,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_ci_workflow",
       "community": 7,
-      "norm_label": "ci workflow reference (.github/workflows/playwright.yml)"
+      "norm_label": "ci workflow reference (.github/workflows/playwright.yml)",
+      "id": "claude_claude_claude_claude_md_ci_workflow"
     },
     {
       "label": ".env file (gitignored secrets/config)",
@@ -786,9 +1206,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_env_file",
-      "community": 3,
-      "norm_label": ".env file (gitignored secrets/config)"
+      "community": 27,
+      "norm_label": ".env file (gitignored secrets/config)",
+      "id": "claude_claude_claude_claude_md_env_file"
     },
     {
       "label": "dotenv (env loader)",
@@ -799,9 +1219,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_dotenv",
-      "community": 3,
-      "norm_label": "dotenv (env loader)"
+      "community": 25,
+      "norm_label": "dotenv (env loader)",
+      "id": "claude_claude_claude_claude_md_dotenv"
     },
     {
       "label": "playwright.config.ts",
@@ -812,9 +1232,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_playwright_config",
-      "community": 3,
-      "norm_label": "playwright.config.ts"
+      "community": 36,
+      "norm_label": "playwright.config.ts",
+      "id": "claude_claude_claude_claude_md_playwright_config"
     },
     {
       "label": "BASE_URL env var",
@@ -825,9 +1245,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_base_url",
       "community": 3,
-      "norm_label": "base_url env var"
+      "norm_label": "base_url env var",
+      "id": "claude_claude_claude_claude_md_base_url"
     },
     {
       "label": "TEST_USERNAME env var",
@@ -838,9 +1258,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_test_username",
-      "community": 3,
-      "norm_label": "test_username env var"
+      "community": 44,
+      "norm_label": "test_username env var",
+      "id": "claude_claude_claude_claude_md_test_username"
     },
     {
       "label": "TEST_PASSWORD env var",
@@ -851,9 +1271,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_test_password",
-      "community": 3,
-      "norm_label": "test_password env var"
+      "community": 43,
+      "norm_label": "test_password env var",
+      "id": "claude_claude_claude_claude_md_test_password"
     },
     {
       "label": "API_KEY env var",
@@ -864,9 +1284,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_api_key",
       "community": 8,
-      "norm_label": "api_key env var"
+      "norm_label": "api_key env var",
+      "id": "claude_claude_claude_claude_md_api_key"
     },
     {
       "label": "LoginPage.sauceDemoLogin()",
@@ -877,9 +1297,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_loginpage_saucedemologin",
-      "community": 3,
-      "norm_label": "loginpage.saucedemologin()"
+      "community": 33,
+      "norm_label": "loginpage.saucedemologin()",
+      "id": "claude_claude_claude_claude_md_loginpage_saucedemologin"
     },
     {
       "label": "reqres.in practice API",
@@ -890,9 +1310,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_reqres_api",
-      "community": 8,
-      "norm_label": "reqres.in practice api"
+      "community": 40,
+      "norm_label": "reqres.in practice api",
+      "id": "claude_claude_claude_claude_md_reqres_api"
     },
     {
       "label": "tests/UI directory (saucedemo UI tests)",
@@ -903,9 +1323,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_tests_ui",
-      "community": 6,
-      "norm_label": "tests/ui directory (saucedemo ui tests)"
+      "community": 46,
+      "norm_label": "tests/ui directory (saucedemo ui tests)",
+      "id": "claude_claude_claude_claude_md_tests_ui"
     },
     {
       "label": "tests/API directory (reqres.in API tests)",
@@ -916,9 +1336,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_tests_api",
-      "community": 8,
-      "norm_label": "tests/api directory (reqres.in api tests)"
+      "community": 45,
+      "norm_label": "tests/api directory (reqres.in api tests)",
+      "id": "claude_claude_claude_claude_md_tests_api"
     },
     {
       "label": "pages/ directory (page objects)",
@@ -929,9 +1349,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_pages_dir",
-      "community": 6,
-      "norm_label": "pages/ directory (page objects)"
+      "community": 35,
+      "norm_label": "pages/ directory (page objects)",
+      "id": "claude_claude_claude_claude_md_pages_dir"
     },
     {
       "label": "LoginPage",
@@ -942,9 +1362,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_loginpage",
-      "community": 3,
-      "norm_label": "loginpage"
+      "community": 32,
+      "norm_label": "loginpage",
+      "id": "claude_claude_claude_claude_md_loginpage"
     },
     {
       "label": "ShoppingCart",
@@ -955,9 +1375,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_shoppingcart",
-      "community": 6,
-      "norm_label": "shoppingcart"
+      "community": 41,
+      "norm_label": "shoppingcart",
+      "id": "claude_claude_claude_claude_md_shoppingcart"
     },
     {
       "label": "InventoryPage",
@@ -968,9 +1388,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_inventorypage",
-      "community": 6,
-      "norm_label": "inventorypage"
+      "community": 30,
+      "norm_label": "inventorypage",
+      "id": "claude_claude_claude_claude_md_inventorypage"
     },
     {
       "label": "CheckoutPage",
@@ -981,9 +1401,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_checkoutpage",
       "community": 6,
-      "norm_label": "checkoutpage"
+      "norm_label": "checkoutpage",
+      "id": "claude_claude_claude_claude_md_checkoutpage"
     },
     {
       "label": "ItemDetailPage",
@@ -994,9 +1414,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_itemdetailpage",
-      "community": 6,
-      "norm_label": "itemdetailpage"
+      "community": 31,
+      "norm_label": "itemdetailpage",
+      "id": "claude_claude_claude_claude_md_itemdetailpage"
     },
     {
       "label": "Page Object Model pattern",
@@ -1007,9 +1427,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_pom",
-      "community": 6,
-      "norm_label": "page object model pattern"
+      "community": 38,
+      "norm_label": "page object model pattern",
+      "id": "claude_claude_claude_claude_md_pom"
     },
     {
       "label": "data-test selector convention",
@@ -1020,9 +1440,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_data_test_selectors",
-      "community": 11,
-      "norm_label": "data-test selector convention"
+      "community": 23,
+      "norm_label": "data-test selector convention",
+      "id": "claude_claude_claude_claude_md_data_test_selectors"
     },
     {
       "label": "Rationale: data-test survives copy/CSS changes",
@@ -1033,9 +1453,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_data_test_rationale",
-      "community": 11,
-      "norm_label": "rationale: data-test survives copy/css changes"
+      "community": 22,
+      "norm_label": "rationale: data-test survives copy/css changes",
+      "id": "claude_claude_claude_claude_md_data_test_rationale"
     },
     {
       "label": "CheckoutPage.ts",
@@ -1046,9 +1466,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_checkoutpage_ts",
       "community": 11,
-      "norm_label": "checkoutpage.ts"
+      "norm_label": "checkoutpage.ts",
+      "id": "claude_claude_claude_claude_md_checkoutpage_ts"
     },
     {
       "label": "CheckoutPage.fillCustomerInfo()",
@@ -1059,9 +1479,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_checkoutpage_fillcustomerinfo",
-      "community": 2,
-      "norm_label": "checkoutpage.fillcustomerinfo()"
+      "community": 21,
+      "norm_label": "checkoutpage.fillcustomerinfo()",
+      "id": "claude_claude_claude_claude_md_checkoutpage_fillcustomerinfo"
     },
     {
       "label": "checkout.spec.ts (happy path)",
@@ -1072,9 +1492,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_checkout_spec",
-      "community": 12,
-      "norm_label": "checkout.spec.ts (happy path)"
+      "community": 20,
+      "norm_label": "checkout.spec.ts (happy path)",
+      "id": "claude_claude_claude_claude_md_checkout_spec"
     },
     {
       "label": "checkout-negative.spec.ts (negative path)",
@@ -1085,9 +1505,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_checkout_negative_spec",
       "community": 12,
-      "norm_label": "checkout-negative.spec.ts (negative path)"
+      "norm_label": "checkout-negative.spec.ts (negative path)",
+      "id": "claude_claude_claude_claude_md_checkout_negative_spec"
     },
     {
       "label": ".env.example (blank placeholders)",
@@ -1098,9 +1518,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_env_example",
-      "community": 7,
-      "norm_label": ".env.example (blank placeholders)"
+      "community": 26,
+      "norm_label": ".env.example (blank placeholders)",
+      "id": "claude_claude_claude_claude_md_env_example"
     },
     {
       "label": "GitHub Actions Secrets (CI)",
@@ -1111,9 +1531,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_github_actions_secrets",
-      "community": 7,
-      "norm_label": "github actions secrets (ci)"
+      "community": 29,
+      "norm_label": "github actions secrets (ci)",
+      "id": "claude_claude_claude_claude_md_github_actions_secrets"
     },
     {
       "label": "staging branch (all work happens here)",
@@ -1124,9 +1544,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_staging_branch",
-      "community": 7,
-      "norm_label": "staging branch (all work happens here)"
+      "community": 42,
+      "norm_label": "staging branch (all work happens here)",
+      "id": "claude_claude_claude_claude_md_staging_branch"
     },
     {
       "label": "dev branch (PR target from staging)",
@@ -1137,9 +1557,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_dev_branch",
-      "community": 7,
-      "norm_label": "dev branch (pr target from staging)"
+      "community": 24,
+      "norm_label": "dev branch (pr target from staging)",
+      "id": "claude_claude_claude_claude_md_dev_branch"
     },
     {
       "label": "Rationale: staging-only workflow, no feature branches, never commit direct to dev/main",
@@ -1150,9 +1570,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_git_workflow_rationale",
-      "community": 7,
-      "norm_label": "rationale: staging-only workflow, no feature branches, never commit direct to dev/main"
+      "community": 28,
+      "norm_label": "rationale: staging-only workflow, no feature branches, never commit direct to dev/main",
+      "id": "claude_claude_claude_claude_md_git_workflow_rationale"
     },
     {
       "label": "saucedemo-pw-test project architecture (as described in CLAUDE.md)",
@@ -1163,9 +1583,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "claude_claude_claude_md_project",
-      "community": 13,
-      "norm_label": "saucedemo-pw-test project architecture (as described in claude.md)"
+      "community": 39,
+      "norm_label": "saucedemo-pw-test project architecture (as described in claude.md)",
+      "id": "claude_claude_claude_claude_md_project"
     },
     {
       "label": "Playwright Tests workflow",
@@ -1176,9 +1596,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_workflow",
-      "community": 7,
-      "norm_label": "playwright tests workflow"
+      "community": 47,
+      "norm_label": "playwright tests workflow",
+      "id": "github_workflows_playwright_workflow"
     },
     {
       "label": "test job",
@@ -1189,9 +1609,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_test_job",
       "community": 2,
-      "norm_label": "test job"
+      "norm_label": "test job",
+      "id": "github_workflows_playwright_test_job"
     },
     {
       "label": "actions/checkout@v4 step",
@@ -1202,9 +1622,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_checkout_action",
       "community": 2,
-      "norm_label": "actions/checkout@v4 step"
+      "norm_label": "actions/checkout@v4 step",
+      "id": "github_workflows_playwright_checkout_action"
     },
     {
       "label": "oven-sh/setup-bun@v2 step",
@@ -1215,9 +1635,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_setup_bun_action",
       "community": 2,
-      "norm_label": "oven-sh/setup-bun@v2 step"
+      "norm_label": "oven-sh/setup-bun@v2 step",
+      "id": "github_workflows_playwright_setup_bun_action"
     },
     {
       "label": "Install dependencies step (bun install --frozen-lockfile)",
@@ -1228,9 +1648,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_install_deps_step",
       "community": 2,
-      "norm_label": "install dependencies step (bun install --frozen-lockfile)"
+      "norm_label": "install dependencies step (bun install --frozen-lockfile)",
+      "id": "github_workflows_playwright_install_deps_step"
     },
     {
       "label": "Install Playwright Browsers step",
@@ -1241,9 +1661,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_install_browsers_step",
       "community": 2,
-      "norm_label": "install playwright browsers step"
+      "norm_label": "install playwright browsers step",
+      "id": "github_workflows_playwright_install_browsers_step"
     },
     {
       "label": "Run Playwright tests step",
@@ -1254,9 +1674,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_run_tests_step",
       "community": 2,
-      "norm_label": "run playwright tests step"
+      "norm_label": "run playwright tests step",
+      "id": "github_workflows_playwright_run_tests_step"
     },
     {
       "label": "actions/upload-artifact@v4 step",
@@ -1267,9 +1687,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_upload_artifact_action",
       "community": 2,
-      "norm_label": "actions/upload-artifact@v4 step"
+      "norm_label": "actions/upload-artifact@v4 step",
+      "id": "github_workflows_playwright_upload_artifact_action"
     },
     {
       "label": "secrets.BASE_URL",
@@ -1280,9 +1700,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_base_url_secret",
-      "community": 3,
-      "norm_label": "secrets.base_url"
+      "community": 2,
+      "norm_label": "secrets.base_url",
+      "id": "github_workflows_playwright_base_url_secret"
     },
     {
       "label": "secrets.TEST_USERNAME",
@@ -1293,9 +1713,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_test_username_secret",
-      "community": 3,
-      "norm_label": "secrets.test_username"
+      "community": 2,
+      "norm_label": "secrets.test_username",
+      "id": "github_workflows_playwright_test_username_secret"
     },
     {
       "label": "secrets.TEST_PASSWORD",
@@ -1306,9 +1726,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_test_password_secret",
-      "community": 3,
-      "norm_label": "secrets.test_password"
+      "community": 2,
+      "norm_label": "secrets.test_password",
+      "id": "github_workflows_playwright_test_password_secret"
     },
     {
       "label": "secrets.API_KEY",
@@ -1319,9 +1739,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_api_key_secret",
-      "community": 8,
-      "norm_label": "secrets.api_key"
+      "community": 2,
+      "norm_label": "secrets.api_key",
+      "id": "github_workflows_playwright_api_key_secret"
     },
     {
       "label": "secrets.CHECKOUT_FIRST_NAME",
@@ -1332,9 +1752,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_checkout_first_name_secret",
       "community": 2,
-      "norm_label": "secrets.checkout_first_name"
+      "norm_label": "secrets.checkout_first_name",
+      "id": "github_workflows_playwright_checkout_first_name_secret"
     },
     {
       "label": "secrets.CHECKOUT_LAST_NAME",
@@ -1345,9 +1765,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_checkout_last_name_secret",
       "community": 2,
-      "norm_label": "secrets.checkout_last_name"
+      "norm_label": "secrets.checkout_last_name",
+      "id": "github_workflows_playwright_checkout_last_name_secret"
     },
     {
       "label": "secrets.CHECKOUT_ZIP",
@@ -1358,9 +1778,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_checkout_zip_secret",
       "community": 2,
-      "norm_label": "secrets.checkout_zip"
+      "norm_label": "secrets.checkout_zip",
+      "id": "github_workflows_playwright_checkout_zip_secret"
     },
     {
       "label": "playwright-report artifact upload",
@@ -1371,22 +1791,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "github_workflows_playwright_report_artifact",
       "community": 2,
-      "norm_label": "playwright-report artifact upload"
-    },
-    {
-      "label": "saucedemo-pw-test (README project description)",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_saucedemo_pw_test",
-      "community": 13,
-      "norm_label": "saucedemo-pw-test (readme project description)"
+      "norm_label": "playwright-report artifact upload",
+      "id": "github_workflows_playwright_report_artifact"
     }
   ],
   "links": [
@@ -1586,7 +1993,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/CheckoutPage.ts",
-      "source_location": "L55",
+      "source_location": "L78",
       "weight": 1.0,
       "source": "pages_checkoutpage_checkoutpage",
       "target": "pages_checkoutpage_checkoutpage_backtoproducts",
@@ -1636,7 +2043,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/CheckoutPage.ts",
-      "source_location": "L45",
+      "source_location": "L68",
       "weight": 1.0,
       "source": "pages_checkoutpage_checkoutpage",
       "target": "pages_checkoutpage_checkoutpage_finishorder",
@@ -1646,7 +2053,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/CheckoutPage.ts",
-      "source_location": "L51",
+      "source_location": "L74",
       "weight": 1.0,
       "source": "pages_checkoutpage_checkoutpage",
       "target": "pages_checkoutpage_checkoutpage_getcompleteheader",
@@ -1660,6 +2067,16 @@
       "weight": 1.0,
       "source": "pages_checkoutpage_checkoutpage",
       "target": "pages_checkoutpage_checkoutpage_geterrormessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage",
+      "target": "pages_checkoutpage_checkoutpage_getitemtotal",
       "confidence_score": 1.0
     },
     {
@@ -1683,6 +2100,36 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage",
+      "target": "pages_checkoutpage_checkoutpage_gettax",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage",
+      "target": "pages_checkoutpage_checkoutpage_gettotal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage",
+      "target": "pages_checkoutpage_checkoutpage_parseamount",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -1702,6 +2149,39 @@
       "weight": 1.0,
       "source": "tests_ui_checkout_spec",
       "target": "pages_checkoutpage_checkoutpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage_getitemtotal",
+      "target": "pages_checkoutpage_checkoutpage_parseamount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage_gettax",
+      "target": "pages_checkoutpage_checkoutpage_parseamount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/CheckoutPage.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "pages_checkoutpage_checkoutpage_gettotal",
+      "target": "pages_checkoutpage_checkoutpage_parseamount",
       "confidence_score": 1.0
     },
     {
@@ -1718,6 +2198,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_ui_cart_spec",
+      "target": "pages_inventorypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/UI/checkout-negative.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
@@ -1740,10 +2231,32 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_ui_inventory_spec",
+      "target": "pages_inventorypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/UI/login.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
       "source": "tests_ui_login_spec",
+      "target": "pages_inventorypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_ui_menu_spec",
       "target": "pages_inventorypage",
       "confidence_score": 1.0
     },
@@ -1781,7 +2294,27 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/InventoryPage.ts",
-      "source_location": "L32",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "pages_inventorypage_inventorypage",
+      "target": "pages_inventorypage_inventorypage_footerlink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "pages_inventorypage_inventorypage",
+      "target": "pages_inventorypage_inventorypage_getcartbadgecount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L37",
       "weight": 1.0,
       "source": "pages_inventorypage_inventorypage",
       "target": "pages_inventorypage_inventorypage_getitemcount",
@@ -1791,7 +2324,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/InventoryPage.ts",
-      "source_location": "L28",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "pages_inventorypage_inventorypage",
       "target": "pages_inventorypage_inventorypage_getitemnames",
@@ -1801,10 +2334,51 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/InventoryPage.ts",
-      "source_location": "L24",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "pages_inventorypage_inventorypage",
+      "target": "pages_inventorypage_inventorypage_getitemprices",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "pages_inventorypage_inventorypage",
       "target": "pages_inventorypage_inventorypage_openitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "pages_inventorypage_inventorypage",
+      "target": "pages_inventorypage_inventorypage_removeitemfromcart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/InventoryPage.ts",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "pages_inventorypage_inventorypage",
+      "target": "pages_inventorypage_inventorypage_sortby",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_ui_cart_spec",
+      "target": "pages_inventorypage_inventorypage",
       "confidence_score": 1.0
     },
     {
@@ -1833,10 +2407,32 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_ui_inventory_spec",
+      "target": "pages_inventorypage_inventorypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/UI/login.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
       "source": "tests_ui_login_spec",
+      "target": "pages_inventorypage_inventorypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_ui_menu_spec",
       "target": "pages_inventorypage_inventorypage",
       "confidence_score": 1.0
     },
@@ -1848,6 +2444,17 @@
       "weight": 1.0,
       "source": "pages_itemdetailpage",
       "target": "pages_itemdetailpage_itemdetailpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_ui_inventory_spec",
+      "target": "pages_itemdetailpage",
       "confidence_score": 1.0
     },
     {
@@ -1875,10 +2482,51 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/ItemDetailPage.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "pages_itemdetailpage_itemdetailpage",
+      "target": "pages_itemdetailpage_itemdetailpage_backtoproducts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/ItemDetailPage.ts",
       "source_location": "L7",
       "weight": 1.0,
       "source": "pages_itemdetailpage_itemdetailpage",
       "target": "pages_itemdetailpage_itemdetailpage_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/ItemDetailPage.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "pages_itemdetailpage_itemdetailpage",
+      "target": "pages_itemdetailpage_itemdetailpage_getname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/ItemDetailPage.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "pages_itemdetailpage_itemdetailpage",
+      "target": "pages_itemdetailpage_itemdetailpage_removefromcart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_ui_inventory_spec",
+      "target": "pages_itemdetailpage_itemdetailpage",
       "confidence_score": 1.0
     },
     {
@@ -1906,6 +2554,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_ui_cart_spec",
+      "target": "pages_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/UI/checkout-negative.spec.ts",
       "source_location": "L2",
       "weight": 1.0,
@@ -1928,10 +2587,32 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_ui_inventory_spec",
+      "target": "pages_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/UI/login.spec.ts",
       "source_location": "L2",
       "weight": 1.0,
       "source": "tests_ui_login_spec",
+      "target": "pages_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_ui_menu_spec",
       "target": "pages_loginpage",
       "confidence_score": 1.0
     },
@@ -1949,10 +2630,41 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/LoginPage.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "pages_loginpage_loginpage",
+      "target": "pages_loginpage_loginpage_dismisserror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/LoginPage.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "pages_loginpage_loginpage",
+      "target": "pages_loginpage_loginpage_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/LoginPage.ts",
       "source_location": "L11",
       "weight": 1.0,
       "source": "pages_loginpage_loginpage",
       "target": "pages_loginpage_loginpage_saucedemologin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_ui_cart_spec",
+      "target": "pages_loginpage_loginpage",
       "confidence_score": 1.0
     },
     {
@@ -1981,11 +2693,135 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "tests/UI/inventory.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_ui_inventory_spec",
+      "target": "pages_loginpage_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "tests/UI/login.spec.ts",
       "source_location": "L2",
       "weight": 1.0,
       "source": "tests_ui_login_spec",
       "target": "pages_loginpage_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_ui_menu_spec",
+      "target": "pages_loginpage_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "pages_menu",
+      "target": "pages_menu_menu",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_ui_menu_spec",
+      "target": "pages_menu",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_aboutlink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_allitems",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_close",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_logout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_open",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/Menu.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "pages_menu_menu",
+      "target": "pages_menu_menu_resetappstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/menu.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_ui_menu_spec",
+      "target": "pages_menu_menu",
       "confidence_score": 1.0
     },
     {
@@ -1996,6 +2832,17 @@
       "weight": 1.0,
       "source": "pages_shoppingcart",
       "target": "pages_shoppingcart_shoppingcart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_ui_cart_spec",
+      "target": "pages_shoppingcart",
       "confidence_score": 1.0
     },
     {
@@ -2045,6 +2892,26 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/ShoppingCart.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "pages_shoppingcart_shoppingcart",
+      "target": "pages_shoppingcart_shoppingcart_continueshopping",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/ShoppingCart.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "pages_shoppingcart_shoppingcart",
+      "target": "pages_shoppingcart_shoppingcart_getitemcount",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/ShoppingCart.ts",
       "source_location": "L15",
       "weight": 1.0,
       "source": "pages_shoppingcart_shoppingcart",
@@ -2055,7 +2922,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "pages/ShoppingCart.ts",
-      "source_location": "L19",
+      "source_location": "L32",
       "weight": 1.0,
       "source": "pages_shoppingcart_shoppingcart",
       "target": "pages_shoppingcart_shoppingcart_gotocheckout",
@@ -2069,6 +2936,27 @@
       "weight": 1.0,
       "source": "pages_shoppingcart_shoppingcart",
       "target": "pages_shoppingcart_shoppingcart_opencart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "pages/ShoppingCart.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "pages_shoppingcart_shoppingcart",
+      "target": "pages_shoppingcart_shoppingcart_removeitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/UI/cart.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_ui_cart_spec",
+      "target": "pages_shoppingcart_shoppingcart",
       "confidence_score": 1.0
     },
     {
@@ -2195,444 +3083,104 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "conceptually_related_to",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
+      "source_location": "L26",
       "weight": 1.0,
-      "source": "claude_claude_claude_md_bun",
-      "target": "claude_claude_claude_md_npm"
+      "source": "claude_claude",
+      "target": "claude_claude_architecture",
+      "confidence_score": 1.0
     },
     {
-      "relation": "rationale_for",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
+      "source_location": "L5",
       "weight": 1.0,
-      "source": "claude_claude_claude_md_bun_over_npm_rationale",
-      "target": "claude_claude_claude_md_bun"
+      "source": "claude_claude",
+      "target": "claude_claude_commands",
+      "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
+      "source_location": "L35",
       "weight": 1.0,
-      "source": "claude_claude_claude_md_playwright_test_cli",
-      "target": "claude_claude_claude_md_bun"
+      "source": "claude_claude",
+      "target": "claude_claude_conventions",
+      "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
+      "source_location": "L19",
       "weight": 1.0,
-      "source": "claude_claude_claude_md_ci_workflow",
-      "target": "github_workflows_playwright_workflow"
+      "source": "claude_claude",
+      "target": "claude_claude_environment",
+      "confidence_score": 1.0
     },
     {
-      "relation": "references",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
       "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
+      "source_location": "L58",
       "weight": 1.0,
-      "source": "claude_claude_claude_md_checkoutpage_fillcustomerinfo",
-      "target": "claude_claude_claude_md_env_file"
+      "source": "claude_claude",
+      "target": "claude_claude_graphify",
+      "confidence_score": 1.0
     },
     {
-      "relation": "conceptually_related_to",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_example",
-      "target": "claude_claude_claude_md_env_file"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_file",
-      "target": "claude_claude_claude_md_api_key"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_file",
-      "target": "claude_claude_claude_md_base_url"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_file",
-      "target": "claude_claude_claude_md_dotenv"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_file",
-      "target": "claude_claude_claude_md_test_password"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_file",
-      "target": "claude_claude_claude_md_test_username"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_loginpage_saucedemologin",
-      "target": "claude_claude_claude_md_env_file"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_dotenv",
-      "target": "claude_claude_claude_md_playwright_config"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_base_url",
-      "target": "claude_claude_claude_md_playwright_config"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_base_url",
-      "target": "github_workflows_playwright_base_url_secret"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_test_username",
-      "target": "claude_claude_claude_md_loginpage_saucedemologin"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_test_username",
-      "target": "github_workflows_playwright_test_username_secret"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_test_password",
-      "target": "claude_claude_claude_md_loginpage_saucedemologin"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_test_password",
-      "target": "github_workflows_playwright_test_password_secret"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_api_key",
-      "target": "claude_claude_claude_md_reqres_api"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_api_key",
-      "target": "claude_claude_claude_md_tests_api"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_api_key",
-      "target": "github_workflows_playwright_api_key_secret"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_loginpage",
-      "target": "claude_claude_claude_md_loginpage_saucedemologin"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_tests_api",
-      "target": "claude_claude_claude_md_reqres_api"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_tests_ui",
-      "target": "claude_claude_claude_md_pages_dir"
-    },
-    {
-      "relation": "implements",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_tests_ui",
-      "target": "claude_claude_claude_md_pom"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_pages_dir",
-      "target": "claude_claude_claude_md_checkoutpage"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_pages_dir",
-      "target": "claude_claude_claude_md_inventorypage"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_pages_dir",
-      "target": "claude_claude_claude_md_itemdetailpage"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_pages_dir",
-      "target": "claude_claude_claude_md_loginpage"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_pages_dir",
-      "target": "claude_claude_claude_md_shoppingcart"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_checkoutpage",
-      "target": "claude_claude_claude_md_checkoutpage_fillcustomerinfo"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_data_test_rationale",
-      "target": "claude_claude_claude_md_data_test_selectors"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_data_test_selectors",
-      "target": "claude_claude_claude_md_checkoutpage_ts"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_checkoutpage_fillcustomerinfo",
-      "target": "github_workflows_playwright_checkout_first_name_secret"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_checkoutpage_fillcustomerinfo",
-      "target": "github_workflows_playwright_checkout_last_name_secret"
-    },
-    {
-      "relation": "shares_data_with",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_checkoutpage_fillcustomerinfo",
-      "target": "github_workflows_playwright_checkout_zip_secret"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_checkout_spec",
-      "target": "claude_claude_claude_md_checkout_negative_spec"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_example",
-      "target": "claude_claude_claude_md_github_actions_secrets"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_env_example",
-      "target": "github_workflows_playwright_workflow"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_git_workflow_rationale",
-      "target": "claude_claude_claude_md_staging_branch"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_staging_branch",
-      "target": "claude_claude_claude_md_dev_branch"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "AMBIGUOUS",
-      "confidence_score": 0.2,
-      "source_file": ".claude/CLAUDE.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "claude_claude_claude_md_git_workflow_rationale",
-      "target": "github_workflows_playwright_workflow"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.75,
       "source_file": "README.md",
-      "source_location": null,
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_saucedemo_pw_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L39",
       "weight": 1.0,
       "source": "readme_saucedemo_pw_test",
-      "target": "claude_claude_claude_md_project"
+      "target": "readme_ci_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "readme_saucedemo_pw_test",
+      "target": "readme_running_tests",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "readme_saucedemo_pw_test",
+      "target": "readme_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "readme_saucedemo_pw_test",
+      "target": "readme_what_s_in_here",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
@@ -2810,12 +3358,12 @@
       "id": "claude_claude_md_page_objects_pom_hyperedge",
       "label": "Page objects implementing the Page Object Model",
       "nodes": [
-        "claude_claude_claude_md_loginpage",
-        "claude_claude_claude_md_shoppingcart",
-        "claude_claude_claude_md_inventorypage",
-        "claude_claude_claude_md_checkoutpage",
-        "claude_claude_claude_md_itemdetailpage",
-        "claude_claude_claude_md_pom"
+        "claude_claude_claude_claude_md_loginpage",
+        "claude_claude_claude_claude_md_shoppingcart",
+        "claude_claude_claude_claude_md_inventorypage",
+        "claude_claude_claude_claude_md_checkoutpage",
+        "claude_claude_claude_claude_md_itemdetailpage",
+        "claude_claude_claude_claude_md_pom"
       ],
       "relation": "implement",
       "confidence": "EXTRACTED",
@@ -2826,9 +3374,9 @@
       "id": "claude_claude_md_env_var_lifecycle_hyperedge",
       "label": "Three-place env var update lifecycle (.env.example, CI workflow, GitHub Actions Secrets)",
       "nodes": [
-        "claude_claude_claude_md_env_file",
-        "claude_claude_claude_md_env_example",
-        "claude_claude_claude_md_github_actions_secrets",
+        "claude_claude_claude_claude_md_env_file",
+        "claude_claude_claude_claude_md_env_example",
+        "claude_claude_claude_claude_md_github_actions_secrets",
         "github_workflows_playwright_workflow"
       ],
       "relation": "participate_in",
@@ -2853,5 +3401,5 @@
       "source_file": ".github/workflows/playwright.yml"
     }
   ],
-  "built_at_commit": "2c959e6af3257e29d159fa5dae398bb9a1da21a3"
+  "built_at_commit": "2c3f5ba0a23b741b9a8070b40da1a3a04261c0f9"
 }

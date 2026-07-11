@@ -7,6 +7,8 @@ import { ItemDetailPage } from "../../pages/ItemDetailPage"
 const INVALID_USERNAME = 'wrong_user';
 const INVALID_PASSWORD = 'wrong_password';
 const LOCKED_OUT_USERNAME = 'locked_out_user';
+const PROBLEM_USERNAME = 'problem_user';
+const PERFORMANCE_GLITCH_USERNAME = 'performance_glitch_user';
 
 test.describe('Valid Login', () => {
 
@@ -77,6 +79,59 @@ test.describe('Invalid Login', () => {
 
         await expect(page.locator('[data-test="error"]')).toHaveText('Epic sadface: Sorry, this user has been locked out.');
         await expect(page).toHaveURL('/');
+    });
+
+    test('Missing username shows the Username required error', async ({page}) => {
+        const login = new LoginPage(page);
+
+        await page.goto('/');
+        await login.sauceDemoLogin('', process.env.TEST_PASSWORD);
+
+        await expect(login.error()).toHaveText('Epic sadface: Username is required');
+        await expect(page).toHaveURL('/');
+    });
+
+    test('Missing password shows the Password required error', async ({page}) => {
+        const login = new LoginPage(page);
+
+        await page.goto('/');
+        await login.sauceDemoLogin(process.env.TEST_USERNAME, '');
+
+        await expect(login.error()).toHaveText('Epic sadface: Password is required');
+        await expect(page).toHaveURL('/');
+    });
+
+    test('The error message can be dismissed with the X button', async ({page}) => {
+        const login = new LoginPage(page);
+
+        await page.goto('/');
+        await login.sauceDemoLogin(INVALID_USERNAME, INVALID_PASSWORD);
+        await expect(login.error()).toBeVisible();
+
+        await login.dismissError();
+        await expect(login.error()).toBeHidden();
+    });
+
+});
+
+test.describe('Login - special accounts', () => {
+
+    test('problem_user can log in and reaches the inventory', async ({page}) => {
+        const login = new LoginPage(page);
+
+        await page.goto('/');
+        await login.sauceDemoLogin(PROBLEM_USERNAME, process.env.TEST_PASSWORD);
+
+        await expect(page).toHaveURL('/inventory.html');
+    });
+
+    test('performance_glitch_user can log in and reaches the inventory', async ({page}) => {
+        const login = new LoginPage(page);
+
+        await page.goto('/');
+        await login.sauceDemoLogin(PERFORMANCE_GLITCH_USERNAME, process.env.TEST_PASSWORD);
+
+        await expect(page).toHaveURL('/inventory.html');
     });
 
 });

@@ -42,6 +42,29 @@ export class CheckoutPage {
         return this.page.locator('[data-test="total-label"]').textContent();
     }
 
+    /** Item subtotal (before tax) as a number, e.g. 29.99. */
+    async getItemTotal(){
+        const text = await this.page.locator('[data-test="subtotal-label"]').textContent();
+        return this.parseAmount(text);
+    }
+
+    /** Tax amount as a number. */
+    async getTax(){
+        const text = await this.page.locator('[data-test="tax-label"]').textContent();
+        return this.parseAmount(text);
+    }
+
+    /** Grand total (item total + tax) as a number. */
+    async getTotal(){
+        const text = await this.page.locator('[data-test="total-label"]').textContent();
+        return this.parseAmount(text);
+    }
+
+    private parseAmount(text: string | null){
+        const match = text?.match(/\$([\d.]+)/);
+        return match ? Number(match[1]) : NaN;
+    }
+
     async finishOrder(){
         await this.page.locator('[data-test="finish"]').click();
     }
